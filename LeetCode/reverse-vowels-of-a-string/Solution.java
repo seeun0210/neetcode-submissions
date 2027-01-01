@@ -23,5 +23,8 @@ class Solution {
             right--;
         }
         return new String(chars);
+
+        //시간복잡도: O(N)
+        //공간복잡도: O(N)
     }
 }
